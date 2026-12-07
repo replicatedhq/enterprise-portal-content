@@ -1,0 +1,22 @@
+updates/2026-12-07-install-page-requirements.md
+  s_fc520f73a82078::t_f720faa643adc8 6
+  s_fc520f73a82078::t_fe57deb3896f5e 15,17
+  s_fc520f73a82078::t_506964abddcac9 51
+  s_fc520f73a82078::t_70f5a9043e49e5 35,40,48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6126a84faf4dad50acfe8cfa12837daa25444e10",
+  "prompts": {},
+  "sessions": {
+    "s_fc520f73a82078": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "24701b49-78bb-45c5-aa65-5fcd87d1bc22",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Lawrence Lee Keener <lawrence@replicated.com>"
+    }
+  }
+}
