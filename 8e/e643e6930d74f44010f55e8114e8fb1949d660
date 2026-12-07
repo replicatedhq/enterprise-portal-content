@@ -1,0 +1,19 @@
+updates/2026-12-07-install-page-requirements.md
+  s_fc520f73a82078::t_c08672fbcbaf6a 1-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8ee643e6930d74f44010f55e8114e8fb1949d660",
+  "prompts": {},
+  "sessions": {
+    "s_fc520f73a82078": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "24701b49-78bb-45c5-aa65-5fcd87d1bc22",
+        "model": "unknown"
+      },
+      "human_author": "Lawrence Lee Keener <lawrence@replicated.com>"
+    }
+  }
+}
