@@ -1,0 +1,14 @@
+updates/2026-12-07-install-page-requirements.md
+  h_a187b1a47af8c8 13,35,40,48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c09a22d9bbb90d77cb9ffb7e306cffed4b910f40",
+  "prompts": {},
+  "humans": {
+    "h_a187b1a47af8c8": {
+      "author": "Lawrence Lee Keener <lawrence@replicated.com>"
+    }
+  }
+}
