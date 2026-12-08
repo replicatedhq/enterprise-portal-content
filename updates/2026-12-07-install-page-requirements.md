@@ -10,7 +10,7 @@ affects:
 
 The default Linux (Embedded Cluster) install page listed 4 CPUs, 8GB RAM, a 40GB disk, and specific operating systems, and ended with a `kubectl get pods -A` and `https://$(hostname):8800` check. Those are not the requirements the Embedded Cluster installer checks, `kubectl` is not on the host's path after an Embedded Cluster install, and the Admin Console does not run on port 8800.
 
-The Linux page now lists the minimums the installer checks before it installs: 2 CPU cores, 2 GB of memory, and 40 GiB of disk space for the data directory. It tells the customer to open the Admin Console URL the installer prints at the end of the install.
+The Linux page now lists the minimums the installer checks before it installs: 2 CPU cores, a CPU that supports x86-64-v2 on x86 hosts, 2 GB of memory, and 40 GiB of disk space for the data directory. It tells the customer to open the Admin Console URL the installer prints at the end of the install.
 
 The default Helm install page listed a StorageClass as a requirement and told customers that the install fails without a default StorageClass. That is only true for applications that create persistent volume claims, so the requirement and tip are removed. The page also required Kubernetes v1.26 or later. The Kubernetes versions a Helm install supports depend on your chart, so the page no longer names a version.
 
@@ -32,12 +32,12 @@ git remote add upstream https://github.com/replicatedhq/enterprise-portal-conten
 git fetch upstream
 ```
 
-The commands below use this update's template commit, `1d43bf43264ece941bb3222b74c1eb45ff11d43b`.
+The commands below use this update's template commit, `dbbebd1816e406e759312862e8f29e598b912277`.
 
 ### 3. Compare your pages
 
 ```shell
-git diff HEAD 1d43bf43264ece941bb3222b74c1eb45ff11d43b -- pages/installation/linux.md pages/installation/helm.md
+git diff HEAD dbbebd1816e406e759312862e8f29e598b912277 -- pages/installation/linux.md pages/installation/helm.md
 ```
 
 ### 4. Take the new pages
@@ -45,7 +45,7 @@ git diff HEAD 1d43bf43264ece941bb3222b74c1eb45ff11d43b -- pages/installation/lin
 If you have not customized the install pages:
 
 ```shell
-git checkout 1d43bf43264ece941bb3222b74c1eb45ff11d43b -- pages/installation/linux.md pages/installation/helm.md
+git checkout dbbebd1816e406e759312862e8f29e598b912277 -- pages/installation/linux.md pages/installation/helm.md
 ```
 
 If you keep customized pages, replace the Linux Requirements list with your application's requirements (at least the installer minimums above), delete the `<CommandBlock>` under Verify Installation, remove the StorageClass line and tip from the Helm page unless your application needs them, and replace "Kubernetes cluster v1.26 or later" with the Kubernetes versions your application supports.
