@@ -11,11 +11,15 @@ Install your application on a Linux server using Embedded Cluster. Read the docs
 
 ## Requirements
 
-Confirm the target host meets these prerequisites before installing:
+Confirm the target host meets these minimums before installing:
 
-- Ubuntu 20.04+ / RHEL 8+ / CentOS 8+
-- 4 CPUs, 8GB RAM, 40GB disk minimum
+- 2 CPU cores
+- On x86 hosts, a CPU that supports x86-64-v2
+- 2 GB of memory
+- 40 GiB of disk space for the data directory, less than 80% full
 - Root or sudo access
+
+The installer checks CPU, memory, and disk space before it installs and stops if the host does not meet them. The application may need more than these minimums.
 
 ## Choose an installation
 
@@ -53,14 +57,6 @@ The admin console URL is printed at the end of the installation. Bookmark it —
 </Tip>
 
 Once the installer completes, it will print the URL for the admin console. Open it in your browser to continue with application setup.
-
-<CommandBlock>
-# Check that all pods are running
-kubectl get pods -A
-
-# Access the admin console
-echo "Admin Console: https://$(hostname):8800"
-</CommandBlock>
 
 ## Post-Install
 
