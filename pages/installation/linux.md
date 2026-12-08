@@ -14,6 +14,7 @@ Install your application on a Linux server using Embedded Cluster. Read the docs
 Confirm the target host meets these minimums before installing:
 
 - 2 CPU cores
+- On x86 hosts, a CPU that supports x86-64-v2
 - 2 GB of memory
 - 40 GiB of disk space for the data directory, less than 80% full
 - Root or sudo access
