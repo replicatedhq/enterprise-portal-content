@@ -1,0 +1,19 @@
+pages/installation/linux.md
+  s_fc520f73a82078::t_cf1fd401bf7f37 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dbbebd1816e406e759312862e8f29e598b912277",
+  "prompts": {},
+  "sessions": {
+    "s_fc520f73a82078": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "24701b49-78bb-45c5-aa65-5fcd87d1bc22",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Lawrence Lee Keener <lawrence@replicated.com>"
+    }
+  }
+}
