@@ -17,7 +17,7 @@ Review the following prerequisites before installing.
 - Helm 3.x installed on your workstation
 - kubectl configured with cluster access
 
-## Choose an installation
+## Start or resume an installation
 
 <PendingInstallSelector method="helm" />
 
@@ -42,10 +42,6 @@ The commands below are personalized to your selected installation. If you switch
 
 <HelmInstallAssets />
 
-## Post-Install
+## After you install
 
-<Note>
-After installation, verify that all pods are running with `kubectl get pods` before proceeding to post-installation configuration.
-</Note>
-
-See the post-installation documentation for next steps including configuring TLS, setting up backups, and connecting to your identity provider.
+Check that all pods are running with `kubectl get pods` in the namespace you installed into.

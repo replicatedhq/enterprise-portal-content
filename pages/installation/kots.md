@@ -32,7 +32,7 @@ install steps update for online, proxy, or air gap.
 
 </WhenNetwork>
 
-## Choose an installation
+## Start or resume an installation
 
 <PendingInstallSelector method="kots" />
 
@@ -179,3 +179,9 @@ In the Admin Console, upload your license, then upload the application
 </InstallStep>
 
 </WhenNetwork>
+
+## After you install
+
+Use the Admin Console to manage the application: apply updates, check status, and change configuration.
+
+<AdminConsoleCommand installType="kots" lead="To reopen the Admin Console, run" />

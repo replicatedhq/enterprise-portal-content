@@ -15,7 +15,7 @@ below. The install steps update for online, proxy, or air gap.
 
 - A Linux server with root or sudo access
 
-## Choose an installation
+## Start or resume an installation
 
 <PendingInstallSelector method="kurl" />
 
@@ -50,9 +50,12 @@ installations or rename your instance, the steps will update automatically.
 
 <KurlInstallAssets stepNumber={2} />
 
-## Verify Installation
+## After you install
 
 When the installer finishes, it prints the Admin Console URL and password. Open
 the URL in your browser and upload the license you downloaded in step 1. For an
 air gap install, also upload the application air gap bundle. Complete
 configuration and preflight checks, then deploy.
+
+Bookmark the Admin Console URL. You use it to manage the application: apply
+updates, check status, and change configuration.
