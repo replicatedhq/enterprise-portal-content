@@ -1,0 +1,21 @@
+pages/installation/kurl.md
+  s_43f712d933b249::t_d0d85dba27c5df 10-12,14-40,44-51,53,55-58
+pages/home.md
+  s_43f712d933b249::t_d0d85dba27c5df 16-18,22-24,46-49,52-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "859f06cb7e1a02f7a351ab7c9c797d05001c8c5d",
+  "prompts": {},
+  "sessions": {
+    "s_43f712d933b249": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "92545dc4-b209-4f60-bb47-69c41fc7b517",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Lawrence Lee Keener <lawrence@replicated.com>"
+    }
+  }
+}
