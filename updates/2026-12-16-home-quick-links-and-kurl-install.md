@@ -76,8 +76,8 @@ git checkout 859f06cb7e1a02f7a351ab7c9c797d05001c8c5d -- pages/home.md pages/ins
 
 If you keep customized files:
 
-- In `pages/home.md`, replace the `<Tabs groupId="install-method">` block under Quick Links with the list above, and add the kURL and KOTS lines to Available Features.
-- In `pages/installation/kurl.md`, remove `isAirgapSupported` from `visible_when` and add the Choose an installation, Configuration, and Install sections from the template page.
+- In `pages/home.md`, replace the Quick Links block with the list above, and add the kURL and KOTS lines to Available Features. Depending on when your repo was created, that block is `<Tabs groupId="install-method">` or `<OptionSelector ... storageKey="install-method">`.
+- In `pages/installation/kurl.md`, remove `isAirgapSupported` from `visible_when`. Replace the Download License and Download Assets sections with the Requirements, Choose an installation, Configuration, Install, and Verify Installation sections from the template page.
 - In `toc.yaml`, remove `isAirgapSupported` from the `visible_when` of the entry for `pages/installation/kurl.md`.
 
 ### 5. Review, preview, commit, and push
