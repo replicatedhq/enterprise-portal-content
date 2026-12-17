@@ -59,3 +59,9 @@ configuration and preflight checks, then deploy.
 
 Bookmark the Admin Console URL. You use it to manage the application: apply
 updates, check status, and change configuration.
+
+{{#if vendorNote}}
+Note for the vendor, hidden from customers. Nothing sets `vendorNote`, so this
+block never shows. Replace it with how your customers reach your application:
+its address, how to sign in the first time, and anything else they do next.
+{{/if}}
