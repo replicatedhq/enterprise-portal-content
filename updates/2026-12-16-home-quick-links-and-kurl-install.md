@@ -51,7 +51,7 @@ The Linux page's Requirements now list inbound TCP port 30000 from the customer'
 
 The **Choose an installation** heading on all four install pages is now **Start or resume an installation**.
 
-**Add your own final steps.** The After you install text is generic. It does not say how to reach your application. Add that to each install page you ship: the application's address, how to sign in the first time, and anything else your customers do next.
+**Add your own final steps.** The After you install text is generic. It does not say how to reach your application. Add that to each install page you ship: the application's address, how to sign in the first time, and anything else your customers do next. Each section ends with a note that says this, inside `{{#if vendorNote}}`. Nothing sets `vendorNote`, so customers never see the note. Replace the whole block, including the `{{#if vendorNote}}` and `{{/if}}` lines, with your own text.
 
 **If you customized these files.** If your home page links to the kURL install page, change the `visible_when` on that page and in `toc.yaml` in the same commit, or a kURL customer without air gap gets a link to a page they cannot open. If your kURL page keeps `<KurlDownloadAssets />`, remove it when you add `<KurlInstallAssets />`. The air gap steps from `<KurlInstallAssets />` already include the same downloads, so keeping both shows them twice. To keep only the optional CLI downloads in their own section, use `<KurlDownloadAssets cliOnly={true} />`.
 
@@ -71,12 +71,12 @@ git remote add upstream https://github.com/replicatedhq/enterprise-portal-conten
 git fetch upstream
 ```
 
-The commands below use this update's template commit, `23377e5d65bfa8c1196c5b59ce0c1a23959bff5d`.
+The commands below use this update's template commit, `d59a30f5a58c32f4b4d2d39bed1cea079e7e1bb9`.
 
 ### 3. Compare your files
 
 ```shell
-git diff HEAD 23377e5d65bfa8c1196c5b59ce0c1a23959bff5d -- pages/home.md pages/installation/linux.md pages/installation/helm.md pages/installation/kots.md pages/installation/kurl.md toc.yaml
+git diff HEAD d59a30f5a58c32f4b4d2d39bed1cea079e7e1bb9 -- pages/home.md pages/installation/linux.md pages/installation/helm.md pages/installation/kots.md pages/installation/kurl.md toc.yaml
 ```
 
 ### 4. Take the new files, or copy the changes
@@ -84,7 +84,7 @@ git diff HEAD 23377e5d65bfa8c1196c5b59ce0c1a23959bff5d -- pages/home.md pages/in
 If you have not customized these files:
 
 ```shell
-git checkout 23377e5d65bfa8c1196c5b59ce0c1a23959bff5d -- pages/home.md pages/installation/linux.md pages/installation/helm.md pages/installation/kots.md pages/installation/kurl.md toc.yaml
+git checkout d59a30f5a58c32f4b4d2d39bed1cea079e7e1bb9 -- pages/home.md pages/installation/linux.md pages/installation/helm.md pages/installation/kots.md pages/installation/kurl.md toc.yaml
 ```
 
 If you keep customized files:
