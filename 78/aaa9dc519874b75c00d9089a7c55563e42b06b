@@ -1,0 +1,19 @@
+updates/2026-12-16-home-quick-links-and-kurl-install.md
+  s_43f712d933b249::t_fb05bee02fb530 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "78aaa9dc519874b75c00d9089a7c55563e42b06b",
+  "prompts": {},
+  "sessions": {
+    "s_43f712d933b249": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "92545dc4-b209-4f60-bb47-69c41fc7b517",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Lawrence Lee Keener <lawrence@replicated.com>"
+    }
+  }
+}
