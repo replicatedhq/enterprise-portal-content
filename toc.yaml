@@ -13,7 +13,6 @@ navigation:
         visible_when:
           entitlements:
             - isKurlInstallEnabled
-            - isAirgapSupported
       - title: Existing Cluster (Helm)
         page: pages/installation/helm.md
         visible_when:
