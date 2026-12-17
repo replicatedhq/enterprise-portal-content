@@ -1,7 +1,7 @@
 ---
 id: 2026-12-16-home-quick-links-and-kurl-install
 title: Home page Quick Links by install type and kURL install steps
-published_at: 2026-12-17T18:00:00Z
+published_at: 2026-12-21T18:00:00Z
 impact: recommended
 summary: "The default home page shows one Quick Links list with an install link for each install type the license has, and lists kURL and KOTS existing cluster under Available Features. The default kURL install page now has install steps and shows for kURL customers without air gap."
 affects:
