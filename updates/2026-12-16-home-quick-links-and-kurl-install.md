@@ -40,7 +40,7 @@ The default kURL install page had only Download License and Download Assets, and
 
 `visible_when` for the kURL page now lists only `isKurlInstallEnabled`, in both the page front matter and `toc.yaml`.
 
-**If you customized these files.** If your home page links to the kURL install page, change the `visible_when` on that page and in `toc.yaml` in the same commit, or a kURL customer without air gap gets a link to a page they cannot open. If your kURL page keeps `<KurlDownloadAssets />`, you can leave it in place. The air gap steps from `<KurlInstallAssets />` already include the same downloads.
+**If you customized these files.** If your home page links to the kURL install page, change the `visible_when` on that page and in `toc.yaml` in the same commit, or a kURL customer without air gap gets a link to a page they cannot open. If your kURL page keeps `<KurlDownloadAssets />`, remove it when you add `<KurlInstallAssets />`. The air gap steps from `<KurlInstallAssets />` already include the same downloads, so keeping both shows them twice. To keep only the optional CLI downloads in their own section, use `<KurlDownloadAssets cliOnly={true} />`.
 
 ## Apply this update to your repo
 
