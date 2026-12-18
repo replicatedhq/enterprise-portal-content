@@ -1,0 +1,25 @@
+pages/installation/linux.md
+  s_43f712d933b249::t_e55e523cb6c5c2 21,60-62
+pages/installation/helm.md
+  s_43f712d933b249::t_e55e523cb6c5c2 47,51-53
+pages/installation/kots.md
+  s_43f712d933b249::t_e55e523cb6c5c2 191-193
+pages/installation/kurl.md
+  s_43f712d933b249::t_e55e523cb6c5c2 12,56-57,65-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c533ba7fed8b26980662ef55133514311cc5fdf5",
+  "prompts": {},
+  "sessions": {
+    "s_43f712d933b249": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "92545dc4-b209-4f60-bb47-69c41fc7b517",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Lawrence Lee Keener <lawrence@replicated.com>"
+    }
+  }
+}
