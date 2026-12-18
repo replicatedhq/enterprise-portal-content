@@ -47,13 +47,13 @@ Each of the four install pages now ends with an **After you install** section:
 - **Existing Cluster (KOTS):** use the Admin Console to manage the application, with the command to reopen it. This section is new.
 - **Linux (kURL):** open the Admin Console URL the installer prints, upload the license, and deploy.
 
-The Linux page's Requirements now list inbound TCP port 30000 from the customer's browser to the host, or an SSH tunnel. The customer finishes setup in the browser, and cloud hosts often block the port by default.
+The Linux page's Requirements now list inbound TCP port 30000 (the default) from the customer's browser to the host, or an SSH tunnel. The customer finishes setup in the browser, and cloud hosts often block the port by default.
 
 The **Choose an installation** heading on all four install pages is now **Start or resume an installation**.
 
 **Add your own final steps.** The After you install text is generic. It does not say how to reach your application. Add that to each install page you ship: the application's address, how to sign in the first time, and anything else your customers do next. Each section ends with a note that says this, inside `{{#if vendorNote}}`. Nothing sets `vendorNote`, so customers never see the note. Replace the whole block, including the `{{#if vendorNote}}` and `{{/if}}` lines, with your own text.
 
-**If you customized these files.** If your home page links to the kURL install page, change the `visible_when` on that page and in `toc.yaml` in the same commit, or a kURL customer without air gap gets a link to a page they cannot open. If your kURL page keeps `<KurlDownloadAssets />`, remove it when you add `<KurlInstallAssets />`. The air gap steps from `<KurlInstallAssets />` already include the same downloads, so keeping both shows them twice. To keep only the optional CLI downloads in their own section, use `<KurlDownloadAssets cliOnly={true} />`.
+**If you customized these files.** If your home page links to the kURL install page, change the `visible_when` on that page and in `toc.yaml` in the same commit, or a kURL customer without air gap gets a link to a page they cannot open. If your kURL page keeps `<KurlDownloadAssets />`, remove it when you add `<KurlInstallAssets />`. The air gap steps from `<KurlInstallAssets />` already include the same downloads, so keeping both shows them twice.
 
 ## Apply this update to your repo
 
@@ -71,12 +71,13 @@ git remote add upstream https://github.com/replicatedhq/enterprise-portal-conten
 git fetch upstream
 ```
 
-The commands below use this update's template commit, `d59a30f5a58c32f4b4d2d39bed1cea079e7e1bb9`.
+The commands below use this update's template commit, `c533ba7fed8b26980662ef55133514311cc5fdf5`.
 
 ### 3. Compare your files
 
 ```shell
-git diff HEAD d59a30f5a58c32f4b4d2d39bed1cea079e7e1bb9 -- pages/home.md pages/installation/linux.md pages/installation/helm.md pages/installation/kots.md pages/installation/kurl.md toc.yaml
+git diff HEAD c533ba7fed8b26980662ef55133514311cc5fdf5 -- pages/home.md pages/installation/linux.md pages/installation/helm.md pages/installation/kots.md pages/installation/kurl.md
+git diff HEAD c533ba7fed8b26980662ef55133514311cc5fdf5 -- toc.yaml
 ```
 
 ### 4. Take the new files, or copy the changes
@@ -84,18 +85,19 @@ git diff HEAD d59a30f5a58c32f4b4d2d39bed1cea079e7e1bb9 -- pages/home.md pages/in
 If you have not customized these files:
 
 ```shell
-git checkout d59a30f5a58c32f4b4d2d39bed1cea079e7e1bb9 -- pages/home.md pages/installation/linux.md pages/installation/helm.md pages/installation/kots.md pages/installation/kurl.md toc.yaml
+git checkout c533ba7fed8b26980662ef55133514311cc5fdf5 -- pages/home.md pages/installation/linux.md pages/installation/helm.md pages/installation/kots.md pages/installation/kurl.md
 ```
 
 If you keep customized files:
 
 - In `pages/home.md`, replace the Quick Links block with the list above, and add the kURL and KOTS lines to Available Features. Depending on when your repo was created, that block is `<Tabs groupId="install-method">` or `<OptionSelector ... storageKey="install-method">`.
 - In `pages/installation/kurl.md`, remove `isAirgapSupported` from `visible_when`. Replace the Download License and Download Assets sections with the Requirements, Start or resume an installation, Configuration, Install, and After you install sections from the template page.
-- In `toc.yaml`, remove `isAirgapSupported` from the `visible_when` of the entry for `pages/installation/kurl.md`.
 - In `pages/installation/linux.md`, add the port 30000 line to Requirements, and replace the Verify Installation and Post-Install sections with the After you install section from the template page.
 - In `pages/installation/helm.md`, replace the Post-Install section with the After you install section from the template page.
 - In `pages/installation/kots.md`, add the After you install section from the template page at the end.
 - In all four install pages, rename the `## Choose an installation` heading to `## Start or resume an installation`.
+
+In both cases, edit `toc.yaml` by hand: remove `isAirgapSupported` from the `visible_when` of the entry for `pages/installation/kurl.md`. Do not check out the template's `toc.yaml`. It can list pages that your repo does not have, and those show as Page Not Found.
 
 ### 5. Review, preview, commit, and push
 
