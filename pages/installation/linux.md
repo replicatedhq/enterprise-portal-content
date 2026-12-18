@@ -18,10 +18,11 @@ Confirm the target host meets these minimums before installing:
 - 2 GB of memory
 - 40 GiB of disk space for the data directory, less than 80% full
 - Root or sudo access
+- Inbound TCP port 30000 (the default) from your browser to the host. You finish setup in the browser at the URL the installer prints. If the port is not reachable, use an SSH tunnel, for example `ssh -L 30000:HOST_IP:30000 USER@HOST`, and open the URL with `localhost` as the host.
 
 The installer checks CPU, memory, and disk space before it installs and stops if the host does not meet them. The application may need more than these minimums.
 
-## Choose an installation
+## Start or resume an installation
 
 <PendingInstallSelector method="linux" />
 
@@ -50,14 +51,13 @@ The commands below are personalized to your selected installation. If you switch
 
 <LinuxInstallAssets />
 
-## Verify Installation
+## After you install
 
-<Tip title="Admin Console Access">
-The admin console URL is printed at the end of the installation. Bookmark it — you'll use it to manage updates, check status, and configure the application.
-</Tip>
+The installer prints a URL. Open it in your browser to finish setup. Bookmark it. You use the same URL to manage the application: apply updates, check status, and change configuration.
 
-Once the installer completes, it will print the URL for the admin console. Open it in your browser to continue with application setup.
-
-## Post-Install
-
-See the post-installation documentation for next steps including configuring TLS, setting up backups, and connecting to your identity provider.
+{{#if vendorNote}}
+Note for the vendor, hidden from customers. Nothing sets `vendorNote`, so this
+block never shows. Replace this whole block, including its first and last
+lines, with how your customers reach your application: its address, how to
+sign in the first time, and anything else they do next.
+{{/if}}

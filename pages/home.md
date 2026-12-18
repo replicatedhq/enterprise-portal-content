@@ -13,8 +13,14 @@ Your installation includes access to the following features:
 {{#if entitlements.isEmbeddedClusterDownloadEnabled}}
 - **Linux (Embedded Cluster):** Install on a Linux server using Embedded Cluster
 {{/if}}
+{{#if entitlements.isKurlInstallEnabled}}
+- **Linux (kURL):** Install on a Linux server using kURL
+{{/if}}
 {{#if entitlements.isHelmInstallEnabled}}
 - **Helm Installation:** Deploy to existing Kubernetes clusters using Helm charts
+{{/if}}
+{{#if entitlements.isKotsInstallEnabled}}
+- **Existing Cluster (KOTS):** Deploy to existing Kubernetes clusters using the KOTS Admin Console
 {{/if}}
 {{#if entitlements.isAirgapSupported}}
 - **Air Gap Support:** Install in disconnected environments
@@ -36,27 +42,19 @@ Use the sidebar navigation on the left to explore available documentation sectio
 
 ## Quick Links
 
-<Tabs groupId="install-method">
-<Tab title="Linux">
-
 {{#if entitlements.isEmbeddedClusterDownloadEnabled}}
-- [Linux Installation](installation/linux)
+- [Linux (Embedded Cluster)](installation/linux)
 {{/if}}
-- [Release History](installation/release-history)
-- [Instances & Updates](updates/instances)
-- [Support Bundles](support/bundles)
-- [FAQ](support/faq)
-
-</Tab>
-<Tab title="Helm">
-
+{{#if entitlements.isKurlInstallEnabled}}
+- [Linux (kURL)](installation/kurl)
+{{/if}}
 {{#if entitlements.isHelmInstallEnabled}}
-- [Helm Installation](installation/helm)
+- [Existing Cluster (Helm)](installation/helm)
+{{/if}}
+{{#if entitlements.isKotsInstallEnabled}}
+- [Existing Cluster (KOTS)](installation/kots)
 {{/if}}
 - [Release History](installation/release-history)
 - [Instances & Updates](updates/instances)
 - [Support Bundles](support/bundles)
 - [FAQ](support/faq)
-
-</Tab>
-</Tabs>
