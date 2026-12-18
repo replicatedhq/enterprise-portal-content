@@ -44,10 +44,11 @@ The commands below are personalized to your selected installation. If you switch
 
 ## After you install
 
-Check that all pods are running with `kubectl get pods` in the namespace you installed into.
+Check that all pods are running with `kubectl get pods -n <namespace>`, using the namespace you installed into.
 
 {{#if vendorNote}}
 Note for the vendor, hidden from customers. Nothing sets `vendorNote`, so this
-block never shows. Replace it with how your customers reach your application:
-its address, how to sign in the first time, and anything else they do next.
+block never shows. Replace this whole block, including its first and last
+lines, with how your customers reach your application: its address, how to
+sign in the first time, and anything else they do next.
 {{/if}}
